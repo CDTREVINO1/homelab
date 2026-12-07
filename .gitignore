@@ -15,6 +15,10 @@ kubeconfig
 .private/
 .task/
 .venv/
+.envrc
 .DS_Store
 Thumbs.db
+kubeconfig
 *~
+mise.toml
+scripts/
