@@ -31,3 +31,6 @@ spec:
   values:
     grafana:
       adminPassword: master
+      ingress:
+        enabled: true
+        ingressClassName: traefik
