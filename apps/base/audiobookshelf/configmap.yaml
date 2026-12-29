@@ -6,5 +6,5 @@ metadata:
 data: 
   CONFIG_PATH: ./config
   METADATA_PATH: ./metadata
-  PORT: 3005
+  PORT: "3005"
   TZ: "America/Chicago"
