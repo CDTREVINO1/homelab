@@ -12,26 +12,26 @@ spec:
       labels:
         app: audiobookshelf
     spec:
-      securityContext:
-        fsGroup: 1000
-        runAsUser: 1000
-        runAsGroup: 1000
+  # securityContext:
+  #   fsGroup: 1000
+  #   runAsUser: 1000
+  #   runAsGroup: 1000
       containers:
         - name: audiobookshelf
           image: ghcr.io/advplyr/audiobookshelf:3.0.1
           envFrom:
-            #  - secretRef:
-            #      name: audiobookshelf-credentials
+          # - secretRef:
+          #     name: audiobookshelf-credentials
             - configMapRef:
                 name: audiobookshelf-configmap
-          ports: 
-            - containerPort: 3005
-          securityContext:
-            allowPrivilegeEscalation: false
-              #          volumeMounts:
-              #            - name: audiobookshelf-data
-              #              mountPath: /etc/audiobookshelf/data
-              #      volumes:
-              #        - name: audiobookshelf-data
-              #          persistentVolumeClaim:
-              #            claimName: audiobookshelf-data-pvc
+        # ports: 
+        #   - containerPort: 3005
+        # securityContext:
+        #   allowPrivilegeEscalation: false
+        # volumeMounts:
+        #   - name: audiobookshelf-data
+        #         mountPath: /etc/audiobookshelf/data
+    # volumes:
+    #   - name: audiobookshelf-data
+    #     persistentVolumeClaim:
+    #       claimName: audiobookshelf-data-pvc
